@@ -1,0 +1,15 @@
+# Call recordings and anything generated from them: never commit
+*.wav
+*.mp3
+*.rttm
+*.xlsx
+Files/*
+!Files/Model/
+!Files/intent_model/
+!Files/intent_casual_phrases/
+Files/Model/*.csv
+
+.idea/
+.DS_Store
+__pycache__/
+venv/
